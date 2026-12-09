@@ -5,10 +5,10 @@
   "direction": ">",
   "threshold": 0,
   "claim": "NEAR Intents 30d volume is higher than a year ago",
-  "value": 60.698499,
+  "value": 66.279353,
   "threshold_value": 0,
   "status": "BULL",
-  "as_of": "2026-12-07"
+  "as_of": "2026-12-08"
  },
  {
   "id": "intents_momentum",
@@ -16,10 +16,10 @@
   "direction": ">",
   "threshold": 0,
   "claim": "NEAR Intents 30d volume is growing month over month",
-  "value": 34.428969,
+  "value": 42.005434,
   "threshold_value": 0,
   "status": "BULL",
-  "as_of": "2026-12-07"
+  "as_of": "2026-12-08"
  },
  {
   "id": "usage_growth",
@@ -60,7 +60,7 @@
   "direction": ">",
   "threshold": 10,
   "claim": "Fee burn offsets at least 10% of max issuance",
-  "value": 0.664456,
+  "value": 0.664403,
   "threshold_value": 10,
   "status": "BEAR",
   "as_of": "2026-11-20"
@@ -71,10 +71,10 @@
   "direction": ">",
   "threshold": 0,
   "claim": "Stablecoin supply on NEAR higher than a year ago",
-  "value": 7.450297,
+  "value": 7.430085,
   "threshold_value": 0,
   "status": "BULL",
-  "as_of": "2026-12-08"
+  "as_of": "2026-12-09"
  },
  {
   "id": "tvl_growth",
@@ -82,10 +82,10 @@
   "direction": ">",
   "threshold": 0,
   "claim": "DeFi TVL on NEAR higher than a year ago (USD, price-sensitive)",
-  "value": 8.180745,
+  "value": 4.732835,
   "threshold_value": 0,
   "status": "BULL",
-  "as_of": "2026-12-08"
+  "as_of": "2026-12-09"
  },
  {
   "id": "security_budget",
@@ -93,7 +93,7 @@
   "direction": ">",
   "threshold": 40,
   "claim": "At least 40% of supply is staked",
-  "value": 46.157793,
+  "value": 46.227298,
   "threshold_value": 40,
   "status": "BULL",
   "as_of": "latest"
