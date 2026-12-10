@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T16:42:09+00:00",
+ "generated_at": "2026-12-10T18:09:40+00:00",
  "headline": {
   "txns_30d_avg": {
    "value": 689537.8,
@@ -114,16 +114,16 @@
    "how": "net supply change + burn = what validators were minted"
   },
   "total_supply_rpc": {
-   "value": 1313929104.610845,
+   "value": 1314007333.811628,
    "unit": "NEAR",
-   "as_of": "2026-12-09",
+   "as_of": "2026-12-10",
    "source": "rpc_block",
-   "how": "block 228285566 header.total_supply"
+   "how": "block 228440717 header.total_supply"
   },
   "block_height": {
-   "value": 228285566,
+   "value": 228440717,
    "unit": "block",
-   "as_of": "2026-12-09",
+   "as_of": "2026-12-10",
    "source": "rpc_block",
    "how": "latest final block"
   },
@@ -149,7 +149,7 @@
    "how": "protocol_version"
   },
   "total_staked": {
-   "value": 607393923.080893,
+   "value": 603561079.607084,
    "unit": "NEAR",
    "as_of": "latest",
    "source": "rpc_validators",
@@ -163,114 +163,114 @@
    "how": "len(current_validators)"
   },
   "staking_ratio_pct": {
-   "value": 46.227298,
+   "value": 45.932855,
    "unit": "%",
    "as_of": "latest",
    "source": "rpc_validators+rpc_block",
    "how": "total_staked / total_supply"
   },
   "max_gross_issuance_annual": {
-   "value": 32848227.615271,
+   "value": 32850183.345291,
    "unit": "NEAR/yr",
    "as_of": "latest",
    "source": "rpc_protocol_config+rpc_block",
    "how": "total_supply x max_inflation_rate (upper bound; actual scales with validator uptime)"
   },
   "staking_apr_gross_pct": {
-   "value": 5.40806,
+   "value": 5.442727,
    "unit": "%",
    "as_of": "latest",
    "source": "rpc",
    "how": "issuance x (1 - protocol_reward_rate) / total_staked, before validator commission"
   },
   "burn_to_issuance_pct": {
-   "value": 0.664403,
+   "value": 0.664363,
    "unit": "%",
    "as_of": "2026-11-20",
    "source": "nearblocks_charts+rpc",
    "how": "annualized 30d burn / max gross issuance"
   },
   "breakeven_tx_per_day": {
-   "value": 103764722.877237,
+   "value": 103770900.859985,
    "unit": "tx/day",
    "as_of": "latest",
    "source": "nearblocks_charts+rpc",
    "how": "tx/day needed for burn = issuance at today's fee per tx"
   },
   "tvl_usd": {
-   "value": "135055217",
+   "value": "129913096",
    "unit": "USD",
-   "as_of": "2026-12-09",
+   "as_of": "2026-12-10",
    "source": "llama_chain_tvl",
    "how": "latest DefiLlama chain TVL"
   },
   "tvl_yoy_pct": {
-   "value": 4.732835,
+   "value": -1.831538,
    "unit": "%",
-   "as_of": "2026-12-09",
+   "as_of": "2026-12-10",
    "source": "llama_chain_tvl",
    "how": "TVL now vs 365d earlier"
   },
   "llama_fees_usd_30d": {
-   "value": 89703.0,
+   "value": 89131.0,
    "unit": "USD",
-   "as_of": "2026-12-08",
+   "as_of": "2026-12-09",
    "source": "llama_chain_fees",
    "how": "DefiLlama chain gas fees, 30d sum"
   },
   "llama_fees_usd_30d_yoy_pct": {
-   "value": -55.192635,
+   "value": -54.450866,
    "unit": "%",
-   "as_of": "2026-12-08",
+   "as_of": "2026-12-09",
    "source": "llama_chain_fees",
    "how": "30d sum vs same window a year earlier"
   },
   "llama_fees_usd_1y": {
-   "value": 1066375,
+   "value": 1063837,
    "unit": "USD",
-   "as_of": "2026-12-08",
+   "as_of": "2026-12-09",
    "source": "llama_chain_fees",
    "how": "DefiLlama total1y field"
   },
   "llama_revenue_usd_30d": {
-   "value": 84485.0,
+   "value": 84915.0,
    "unit": "USD",
-   "as_of": "2026-12-08",
+   "as_of": "2026-12-09",
    "source": "llama_chain_revenue",
    "how": "DefiLlama burned share of fees, 30d sum"
   },
   "llama_revenue_usd_30d_yoy_pct": {
-   "value": -39.714288,
+   "value": -38.009198,
    "unit": "%",
-   "as_of": "2026-12-08",
+   "as_of": "2026-12-09",
    "source": "llama_chain_revenue",
    "how": "30d sum vs same window a year earlier"
   },
   "llama_revenue_usd_1y": {
-   "value": 768748,
+   "value": 767802,
    "unit": "USD",
-   "as_of": "2026-12-08",
+   "as_of": "2026-12-09",
    "source": "llama_chain_revenue",
    "how": "DefiLlama total1y field"
   },
   "stablecoin_supply_usd": {
-   "value": 132582166.94,
+   "value": 132573652.82,
    "unit": "USD",
-   "as_of": "2026-12-09",
+   "as_of": "2026-12-10",
    "source": "llama_stablecoins",
    "how": "DefiLlama totalCirculatingUSD.peggedUSD on NEAR"
   },
   "stablecoin_supply_30d_change_pct": {
-   "value": 1.618746,
+   "value": 2.226888,
    "unit": "%",
-   "as_of": "2026-12-09",
+   "as_of": "2026-12-10",
    "source": "llama_stablecoins",
    "how": "stablecoin supply vs 30d earlier"
   },
   "stablecoin_supply_365d_change_pct": {
-   "value": 7.430085,
+   "value": 6.411403,
    "unit": "%",
-   "as_of": "2026-12-09",
+   "as_of": "2026-12-10",
    "source": "llama_stablecoins",
    "how": "stablecoin supply vs 365d earlier"
   },
@@ -282,93 +282,93 @@
    "how": "NEAR's rank by USD-pegged stablecoin supply among 217 chains"
   },
   "dex_volume_near_30d": {
-   "value": 5529122133.54,
+   "value": 5578955688.54,
    "unit": "USD",
-   "as_of": "2026-12-09",
+   "as_of": "2026-12-10",
    "source": "llama_chain_dex",
    "how": "DefiLlama DEX volume attributed to NEAR chain, 30d sum (includes NEAR Intents)"
   },
   "intents_volume_30d": {
-   "value": "5275081085",
+   "value": "5280185802",
    "unit": "USD",
-   "as_of": "2026-12-08",
+   "as_of": "2026-12-09",
    "source": "llama_intents_volume",
    "how": "DefiLlama NEAR Intents volume, 30d sum"
   },
   "intents_volume_30d_mom_pct": {
-   "value": 42.005434,
+   "value": 41.645327,
    "unit": "%",
-   "as_of": "2026-12-08",
+   "as_of": "2026-12-09",
    "source": "llama_intents_volume",
    "how": "30d sum vs previous 30d"
   },
   "intents_volume_30d_yoy_pct": {
-   "value": 66.279353,
+   "value": 66.987335,
    "unit": "%",
-   "as_of": "2026-12-08",
+   "as_of": "2026-12-09",
    "source": "llama_intents_volume",
    "how": "30d sum vs same window a year earlier"
   },
   "intents_volume_1y": {
-   "value": 34891529533,
+   "value": 34984584610,
    "unit": "USD",
-   "as_of": "2026-12-08",
+   "as_of": "2026-12-09",
    "source": "llama_intents_volume",
    "how": "DefiLlama total1y"
   },
   "intents_volume_all_time": {
-   "value": 42280615004,
+   "value": 42451953020,
    "unit": "USD",
-   "as_of": "2026-12-08",
+   "as_of": "2026-12-09",
    "source": "llama_intents_volume",
    "how": "DefiLlama totalAllTime"
   },
   "intents_first_day": {
    "value": "2024-12-10",
    "unit": "date",
-   "as_of": "2026-12-08",
+   "as_of": "2026-12-09",
    "source": "llama_intents_volume",
    "how": "first day with volume in DefiLlama series"
   },
   "intents_fees_30d": {
-   "value": 11837399.0,
+   "value": 11999426.0,
    "unit": "USD",
-   "as_of": "2026-12-08",
+   "as_of": "2026-12-09",
    "source": "llama_intents_fees",
    "how": "DefiLlama NEAR Intents fees, 30d sum"
   },
   "intents_share_of_near_dex_pct": {
-   "value": 95.4054,
+   "value": 94.644699,
    "unit": "%",
-   "as_of": "2026-12-08",
+   "as_of": "2026-12-09",
    "source": "llama",
    "how": "Intents 30d volume / all NEAR-chain DEX 30d volume"
   },
   "near_price_usd": {
-   "value": 2.883191,
+   "value": 2.68586,
    "unit": "USD",
-   "as_of": "2026-12-09",
+   "as_of": "2026-12-10",
    "source": "price_history (CoinGecko)",
    "how": "last daily close"
   },
   "near_price_365d_change_pct": {
-   "value": 59.271036,
+   "value": 52.495658,
    "unit": "%",
-   "as_of": "2026-12-09",
+   "as_of": "2026-12-10",
    "source": "price_history (CoinGecko)",
    "how": "price now vs ~365d earlier (nearest point within 3 days)"
   },
   "price_crosscheck_nearblocks_diff_pct": {
-   "value": 0.236158,
+   "value": -0.218167,
    "unit": "%",
    "as_of": "latest",
    "source": "nearblocks_stats vs price_history (CoinGecko)",
    "how": "NearBlocks spot price vs primary price source (data-quality check)"
   },
   "fees_crosscheck_diff_pct": {
-   "value": 11.462956,
+   "value": 12.178272,
    "unit": "%",
-   "as_of": "2026-12-08",
+   "as_of": "2026-12-09",
    "source": "nearblocks_charts vs llama_chain_fees",
    "how": "NearBlocks 30d fee USD vs DefiLlama 30d fee USD (independent indexers; data-quality check)"
   },
