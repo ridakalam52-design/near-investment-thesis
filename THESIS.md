@@ -4,7 +4,7 @@
 > fetched itself (NEAR RPC, NearBlocks, DefiLlama, CoinGecko). Placeholders whose source failed print
 > `n/a (source failed)` instead of a number. Edit the prose in `templates/THESIS.template.md`, never the numbers.
 >
-> Generated: 2026-12-18T09:35:33+00:00 UTC · Signals right now: **4 bull / 8 bear / 0 unknown** (of 12).
+> Generated: 2026-12-19T09:12:36+00:00 UTC · Signals right now: **5 bull / 7 bear / 0 unknown** (of 12).
 
 ## 1. The claim
 
@@ -24,44 +24,44 @@ holders with ~2.5% dilution and nothing to offset it.
 
 | What | Value | As of (UTC) |
 |---|---|---|
-| NEAR price (CoinGecko) | $2.250 (+57.8% over 365d) | 2026-12-18 |
-| NEAR Intents volume, last 30d | $4.84B (+85.5% YoY, +24.3% vs prior 30d) | DefiLlama |
-| NEAR Intents volume, last 365d / all time | $35.24B / $43.18B (series starts 2024-12-10) | DefiLlama |
-| NEAR Intents fees, last 30d | $10.8M | DefiLlama |
-| Intents share of all DEX volume attributed to NEAR | 93.4% | DefiLlama |
+| NEAR price (CoinGecko) | $2.433 (+58.2% over 365d) | 2026-12-19 |
+| NEAR Intents volume, last 30d | $5.16B (+103.4% YoY, +31.5% vs prior 30d) | DefiLlama |
+| NEAR Intents volume, last 365d / all time | $35.63B / $43.63B (series starts 2024-12-10) | DefiLlama |
+| NEAR Intents fees, last 30d | $11.4M | DefiLlama |
+| Intents share of all DEX volume attributed to NEAR | 93.9% | DefiLlama |
 | Transactions/day (30d avg) | 689,538 (-84.1% YoY) | NearBlocks |
 | Active accounts/day (30d avg) | 70,302 (-72.4% YoY) | NearBlocks |
 | New accounts/day (30d avg) | 8,998 (-95.7% YoY) | NearBlocks |
 | Gas fees, last 30d | 25,626 NEAR ≈ $99,986 (-73.8% YoY in NEAR) | NearBlocks |
-| Gas fees, last 30d (independent check) | $79,749 (NearBlocks differs by +25.4%) | DefiLlama |
+| Gas fees, last 30d (independent check) | $78,916 (NearBlocks differs by +26.7%) | DefiLlama |
 | Annualized burn (70% of fees) | 218,245 NEAR | NearBlocks |
-| Max annual issuance (2.5% of supply) | 32,866,956 NEAR | NEAR RPC |
+| Max annual issuance (2.5% of supply) | 32,869,559 NEAR | NEAR RPC |
 | Burn as % of issuance | 0.7% | derived |
 | Realized net supply growth, last 365d | 2.5% (31,782,062 NEAR) | NearBlocks |
-| Total supply | 1,314,678,243 NEAR at block 229,577,068 | NEAR RPC |
-| Staked / staking ratio / validators | 601,957,117 NEAR / 45.8% / 324 | NEAR RPC |
-| Gross staking APR (before commission) | 5.5% | derived |
-| Stablecoins on NEAR | $130.4M (-1.8% 30d, +5.4% YoY, rank #27) | DefiLlama |
-| DeFi TVL | $107.3M (-4.4% YoY, USD) | DefiLlama |
+| Total supply | 1,314,782,354 NEAR at block 229,716,230 | NEAR RPC |
+| Staked / staking ratio / validators | 605,675,307 NEAR / 46.1% / 323 | NEAR RPC |
+| Gross staking APR (before commission) | 5.4% | derived |
+| Stablecoins on NEAR | $130.5M (-1.5% 30d, +7.6% YoY, rank #28) | DefiLlama |
+| DeFi TVL | $114.7M (+3.6% YoY, USD) | DefiLlama |
 
 Full metric table with the exact computation of each number is in section 8.
 
 ## 3. Bull case
 
-1. **Intents volume.** NEAR Intents settled $35.24B over the last year and
-   $4.84B in the last 30 days (+85.5% vs the same window a year ago).
-   It is now 93.4% of all DEX volume DefiLlama attributes to NEAR — the product, not
+1. **Intents volume.** NEAR Intents settled $35.63B over the last year and
+   $5.16B in the last 30 days (+103.4% vs the same window a year ago).
+   It is now 93.9% of all DEX volume DefiLlama attributes to NEAR — the product, not
    the L1's own DeFi, is where the volume is.
-2. **Intents earns fees.** $10.8M of Intents fees in 30 days vs $79,749 of L1 gas fees
-   (135.5× L1 gas). If even part of that value
+2. **Intents earns fees.** $11.4M of Intents fees in 30 days vs $78,916 of L1 gas fees
+   (144.4× L1 gas). If even part of that value
    is routed back to NEAR (fees, staking demand, token-denominated settlement), the token's value capture changes.
-3. **Security budget.** 45.8% of supply is staked across 324 validators;
+3. **Security budget.** 46.1% of supply is staked across 323 validators;
    stakers earn ~4.9% nominal after an assumed 10.0% commission, i.e. a positive real
-   yield of ~2.4% after dilution.
+   yield of ~2.3% after dilution.
 4. **Inflation is capped on-chain.** `max_inflation_rate` reads 2.5% straight
    from protocol config; realized net supply growth was 2.5% over the last year.
-5. **Short-term liquidity.** Stablecoin supply moved -1.8% in 30 days;
-   TVL is -4.4% YoY.
+5. **Short-term liquidity.** Stablecoin supply moved -1.5% in 30 days;
+   TVL is +3.6% YoY.
 
 ## 4. Bear case
 
@@ -69,15 +69,15 @@ Full metric table with the exact computation of each number is in section 8.
    -72.4% YoY; new accounts -95.7%. Whatever drove
    last year's counts is what a re-run should explain before calling usage "growing".
 2. **Fee burn versus issuance.** Burn offsets 0.7% of issuance. At today's
-   fee per transaction (0.001239 NEAR) the chain would need ~103,823,884 tx/day —
+   fee per transaction (0.001239 NEAR) the chain would need ~103,832,106 tx/day —
    150.6× today — to stop net inflation. That is a 172.6%/yr growth rate for 5 years.
    Holders who don't stake are diluted ~2.5%/yr.
-3. **Intents value does not obviously accrue to the NEAR token.** Intents fees ($10.8M/30d) are
-   not NEAR gas; L1 gas fees moved -51.7% YoY in USD (DefiLlama) and -73.8%
+3. **Intents value does not obviously accrue to the NEAR token.** Intents fees ($11.4M/30d) are
+   not NEAR gas; L1 gas fees moved -51.2% YoY in USD (DefiLlama) and -73.8%
    in NEAR terms, even while Intents volume rose. The value-capture link is the weakest part of the thesis.
-4. **Stablecoin base versus a year ago.** $130.4M on NEAR, +5.4%
-   YoY, rank #27 among chains — small for a chain pitching itself as a settlement layer.
-5. **Intents momentum is not one-way.** The last 30 days were +24.3% vs the 30 days before.
+4. **Stablecoin base versus a year ago.** $130.5M on NEAR, +7.6%
+   YoY, rank #28 among chains — small for a chain pitching itself as a settlement layer.
+5. **Intents momentum is not one-way.** The last 30 days were +31.5% vs the 30 days before.
 
 ## 5. Hypothesis test: does Intents volume lead usage better than price?
 
@@ -118,18 +118,18 @@ max inflation actually minted) is calibrated from the realized supply change: **
 
 | Scenario | Year | Tx/day | Issuance | Burn | Burn/issuance | Net inflation | Staker APR (nominal) | Staker real yield |
 |---|---|---|---|---|---|---|---|---|
-| bear | 0 | 689,538 | 32.87M NEAR | 0.22M NEAR | 0.7% | 2.5% | 4.9% | 2.4% |
-| bear | 1 | 517,153 | 33.68M NEAR | 0.16M NEAR | 0.5% | 2.5% | 5.1% | 2.6% |
-| bear | 3 | 290,899 | 35.38M NEAR | 0.09M NEAR | 0.3% | 2.5% | 5.7% | 3.1% |
-| bear | 5 | 163,631 | 37.17M NEAR | 0.05M NEAR | 0.1% | 2.5% | 6.3% | 3.7% |
-| base | 0 | 689,538 | 32.87M NEAR | 0.22M NEAR | 0.7% | 2.5% | 4.9% | 2.4% |
-| base | 1 | 861,922 | 33.68M NEAR | 0.27M NEAR | 0.8% | 2.5% | 4.9% | 2.4% |
-| base | 3 | 1,346,754 | 35.37M NEAR | 0.43M NEAR | 1.2% | 2.5% | 4.9% | 2.4% |
+| bear | 0 | 689,538 | 32.87M NEAR | 0.22M NEAR | 0.7% | 2.5% | 4.9% | 2.3% |
+| bear | 1 | 517,153 | 33.69M NEAR | 0.16M NEAR | 0.5% | 2.5% | 5.1% | 2.6% |
+| bear | 3 | 290,899 | 35.38M NEAR | 0.09M NEAR | 0.3% | 2.5% | 5.6% | 3.0% |
+| bear | 5 | 163,631 | 37.17M NEAR | 0.05M NEAR | 0.1% | 2.5% | 6.2% | 3.7% |
+| base | 0 | 689,538 | 32.87M NEAR | 0.22M NEAR | 0.7% | 2.5% | 4.9% | 2.3% |
+| base | 1 | 861,922 | 33.69M NEAR | 0.27M NEAR | 0.8% | 2.5% | 4.9% | 2.3% |
+| base | 3 | 1,346,754 | 35.38M NEAR | 0.43M NEAR | 1.2% | 2.5% | 4.9% | 2.4% |
 | base | 5 | 2,104,302 | 37.14M NEAR | 0.67M NEAR | 1.8% | 2.5% | 4.9% | 2.4% |
-| bull | 0 | 689,538 | 32.87M NEAR | 0.22M NEAR | 0.7% | 2.5% | 4.9% | 2.4% |
-| bull | 1 | 1,379,076 | 33.68M NEAR | 0.44M NEAR | 1.3% | 2.5% | 4.8% | 2.3% |
+| bull | 0 | 689,538 | 32.87M NEAR | 0.22M NEAR | 0.7% | 2.5% | 4.9% | 2.3% |
+| bull | 1 | 1,379,076 | 33.69M NEAR | 0.44M NEAR | 1.3% | 2.5% | 4.8% | 2.3% |
 | bull | 3 | 5,516,302 | 35.36M NEAR | 1.75M NEAR | 4.9% | 2.4% | 4.6% | 2.2% |
-| bull | 5 | 22,065,210 | 37.01M NEAR | 6.99M NEAR | 18.9% | 2.0% | 4.4% | 2.4% |
+| bull | 5 | 22,065,210 | 37.02M NEAR | 6.99M NEAR | 18.9% | 2.0% | 4.4% | 2.3% |
 
 After 5 years: net inflation bear 2.5% / base 2.5% /
 bull 2.0%; burn covers bear 0.1% / base 1.8% /
@@ -140,14 +140,14 @@ per tx) still leaves net inflation above zero - **on these numbers the token's c
 
 | Signal | Metric | Value | Bull if | Status | As of |
 |---|---|---|---|---|---|
-| NEAR Intents 30d volume is higher than a year ago | `intents_volume_30d_yoy_pct` | 86 | > 0.000 | **BULL** | 2026-12-17 |
-| NEAR Intents 30d volume is growing month over month | `intents_volume_30d_mom_pct` | 24 | > 0.000 | **BULL** | 2026-12-17 |
+| NEAR Intents 30d volume is higher than a year ago | `intents_volume_30d_yoy_pct` | 103 | > 0.000 | **BULL** | 2026-12-18 |
+| NEAR Intents 30d volume is growing month over month | `intents_volume_30d_mom_pct` | 32 | > 0.000 | **BULL** | 2026-12-18 |
 | Daily active accounts (30d avg) higher than a year ago | `active_accounts_30d_avg_yoy_pct` | -72 | > 0.000 | **BEAR** | 2026-11-20 |
 | Daily transactions (30d avg) higher than a year ago | `txns_30d_avg_yoy_pct` | -84 | > 0.000 | **BEAR** | 2026-11-20 |
 | Gas fees (NEAR-denominated, 30d) higher than a year ago | `fees_near_30d_yoy_pct` | -74 | > 0.000 | **BEAR** | 2026-11-20 |
 | Fee burn offsets at least 10% of max issuance | `burn_to_issuance_pct` | 0.664 | > 10.000 | **BEAR** | 2026-11-20 |
-| Stablecoin supply on NEAR higher than a year ago | `stablecoin_supply_365d_change_pct` | 5.390 | > 0.000 | **BULL** | 2026-12-18 |
-| DeFi TVL on NEAR higher than a year ago (USD, price-sensitive) | `tvl_yoy_pct` | -4.417 | > 0.000 | **BEAR** | 2026-12-18 |
+| Stablecoin supply on NEAR higher than a year ago | `stablecoin_supply_365d_change_pct` | 7.595 | > 0.000 | **BULL** | 2026-12-19 |
+| DeFi TVL on NEAR higher than a year ago (USD, price-sensitive) | `tvl_yoy_pct` | 3.604 | > 0.000 | **BULL** | 2026-12-19 |
 | At least 40% of supply is staked | `staking_ratio_pct` | 46 | > 40.000 | **BULL** | latest |
 | Weekly Intents volume changes lead on-chain usage changes by 1-4 weeks (corr above noise) | `hyp_intents_lead_corr` | 0.007 | > 0.198 | **BEAR** | 2026-11-22 |
 | Intents volume is a better leading indicator of usage than NEAR price | `hyp_intents_minus_price_lead_corr` | -0.023 | > 0.000 | **BEAR** | 2026-11-22 |
@@ -183,43 +183,43 @@ lead-lag correlation rises above the noise band.
 | `realized_net_inflation_365d_pct` | 2.482 | % | 2026-11-20 | nearblocks_charts | net 365d supply change / supply a year ago (already net of burn) |
 | `burn_near_365d` | 399,074 | NEAR | 2026-11-20 | nearblocks_charts | 365d fee sum x 0.7 |
 | `implied_gross_issuance_365d` | 32,181,136 | NEAR | 2026-11-20 | nearblocks_charts | net supply change + burn = what validators were minted |
-| `total_supply_rpc` | 1,314,678,243 | NEAR | 2026-12-18 | rpc_block | block 229577068 header.total_supply |
-| `block_height` | 229,577,068 | block | 2026-12-18 | rpc_block | latest final block |
+| `total_supply_rpc` | 1,314,782,354 | NEAR | 2026-12-19 | rpc_block | block 229716230 header.total_supply |
+| `block_height` | 229,716,230 | block | 2026-12-19 | rpc_block | latest final block |
 | `max_inflation_rate_pct` | 2.500 | %/yr | latest | rpc_protocol_config | EXPERIMENTAL_protocol_config.max_inflation_rate |
 | `protocol_reward_rate_pct` | 0.000 | % | latest | rpc_protocol_config | share of issuance sent to treasury (protocol_reward_rate) |
 | `protocol_version` | 89 |  | latest | rpc_protocol_config | protocol_version |
-| `total_staked` | 601,957,117 | NEAR | latest | rpc_validators | sum of current_validators[].stake |
-| `validator_count` | 324 | validators | latest | rpc_validators | len(current_validators) |
+| `total_staked` | 605,675,307 | NEAR | latest | rpc_validators | sum of current_validators[].stake |
+| `validator_count` | 323 | validators | latest | rpc_validators | len(current_validators) |
 | `staking_ratio_pct` | 46 | % | latest | rpc_validators+rpc_block | total_staked / total_supply |
-| `max_gross_issuance_annual` | 32,866,956 | NEAR/yr | latest | rpc_protocol_config+rpc_block | total_supply x max_inflation_rate (upper bound; actual scales with validator uptime) |
-| `staking_apr_gross_pct` | 5.460 | % | latest | rpc | issuance x (1 - protocol_reward_rate) / total_staked, before validator commission |
+| `max_gross_issuance_annual` | 32,869,559 | NEAR/yr | latest | rpc_protocol_config+rpc_block | total_supply x max_inflation_rate (upper bound; actual scales with validator uptime) |
+| `staking_apr_gross_pct` | 5.427 | % | latest | rpc | issuance x (1 - protocol_reward_rate) / total_staked, before validator commission |
 | `burn_to_issuance_pct` | 0.664 | % | 2026-11-20 | nearblocks_charts+rpc | annualized 30d burn / max gross issuance |
-| `breakeven_tx_per_day` | 103,823,884 | tx/day | latest | nearblocks_charts+rpc | tx/day needed for burn = issuance at today's fee per tx |
-| `tvl_usd` | 107308815 | USD | 2026-12-18 | llama_chain_tvl | latest DefiLlama chain TVL |
-| `tvl_yoy_pct` | -4.417 | % | 2026-12-18 | llama_chain_tvl | TVL now vs 365d earlier |
-| `llama_fees_usd_30d` | 79,749 | USD | 2026-12-17 | llama_chain_fees | DefiLlama chain gas fees, 30d sum |
-| `llama_fees_usd_30d_yoy_pct` | -52 | % | 2026-12-17 | llama_chain_fees | 30d sum vs same window a year earlier |
-| `llama_fees_usd_1y` | 1,045,124 | USD | 2026-12-17 | llama_chain_fees | DefiLlama total1y field |
-| `llama_revenue_usd_30d` | 79,749 | USD | 2026-12-17 | llama_chain_revenue | DefiLlama burned share of fees, 30d sum |
-| `llama_revenue_usd_30d_yoy_pct` | -31 | % | 2026-12-17 | llama_chain_revenue | 30d sum vs same window a year earlier |
-| `llama_revenue_usd_1y` | 759,529 | USD | 2026-12-17 | llama_chain_revenue | DefiLlama total1y field |
-| `stablecoin_supply_usd` | 130,449,868 | USD | 2026-12-18 | llama_stablecoins | DefiLlama totalCirculatingUSD.peggedUSD on NEAR |
-| `stablecoin_supply_30d_change_pct` | -1.837 | % | 2026-12-18 | llama_stablecoins | stablecoin supply vs 30d earlier |
-| `stablecoin_supply_365d_change_pct` | 5.390 | % | 2026-12-18 | llama_stablecoins | stablecoin supply vs 365d earlier |
-| `stablecoin_chain_rank` | 27 | rank | latest | llama_stablecoin_chains | NEAR's rank by USD-pegged stablecoin supply among 219 chains |
-| `dex_volume_near_30d` | 5,179,595,027 | USD | 2026-12-18 | llama_chain_dex | DefiLlama DEX volume attributed to NEAR chain, 30d sum (includes NEAR Intents) |
-| `intents_volume_30d` | 4840309118 | USD | 2026-12-17 | llama_intents_volume | DefiLlama NEAR Intents volume, 30d sum |
-| `intents_volume_30d_mom_pct` | 24 | % | 2026-12-17 | llama_intents_volume | 30d sum vs previous 30d |
-| `intents_volume_30d_yoy_pct` | 86 | % | 2026-12-17 | llama_intents_volume | 30d sum vs same window a year earlier |
-| `intents_volume_1y` | 35,235,437,013 | USD | 2026-12-17 | llama_intents_volume | DefiLlama total1y |
-| `intents_volume_all_time` | 43,177,827,818 | USD | 2026-12-17 | llama_intents_volume | DefiLlama totalAllTime |
-| `intents_first_day` | 2024-12-10 | date | 2026-12-17 | llama_intents_volume | first day with volume in DefiLlama series |
-| `intents_fees_30d` | 10,806,655 | USD | 2026-12-17 | llama_intents_fees | DefiLlama NEAR Intents fees, 30d sum |
-| `intents_share_of_near_dex_pct` | 93 | % | 2026-12-17 | llama | Intents 30d volume / all NEAR-chain DEX 30d volume |
-| `near_price_usd` | 2.250 | USD | 2026-12-18 | price_history (CoinGecko) | last daily close |
-| `near_price_365d_change_pct` | 58 | % | 2026-12-18 | price_history (CoinGecko) | price now vs ~365d earlier (nearest point within 3 days) |
-| `price_crosscheck_nearblocks_diff_pct` | -0.022 | % | latest | nearblocks_stats vs price_history (CoinGecko) | NearBlocks spot price vs primary price source (data-quality check) |
-| `fees_crosscheck_diff_pct` | 25 | % | 2026-12-17 | nearblocks_charts vs llama_chain_fees | NearBlocks 30d fee USD vs DefiLlama 30d fee USD (independent indexers; data-quality check) |
+| `breakeven_tx_per_day` | 103,832,106 | tx/day | latest | nearblocks_charts+rpc | tx/day needed for burn = issuance at today's fee per tx |
+| `tvl_usd` | 114725898 | USD | 2026-12-19 | llama_chain_tvl | latest DefiLlama chain TVL |
+| `tvl_yoy_pct` | 3.604 | % | 2026-12-19 | llama_chain_tvl | TVL now vs 365d earlier |
+| `llama_fees_usd_30d` | 78,916 | USD | 2026-12-18 | llama_chain_fees | DefiLlama chain gas fees, 30d sum |
+| `llama_fees_usd_30d_yoy_pct` | -51 | % | 2026-12-18 | llama_chain_fees | 30d sum vs same window a year earlier |
+| `llama_fees_usd_1y` | 1,043,099 | USD | 2026-12-18 | llama_chain_fees | DefiLlama total1y field |
+| `llama_revenue_usd_30d` | 78,916 | USD | 2026-12-18 | llama_chain_revenue | DefiLlama burned share of fees, 30d sum |
+| `llama_revenue_usd_30d_yoy_pct` | -30 | % | 2026-12-18 | llama_chain_revenue | 30d sum vs same window a year earlier |
+| `llama_revenue_usd_1y` | 758,694 | USD | 2026-12-18 | llama_chain_revenue | DefiLlama total1y field |
+| `stablecoin_supply_usd` | 130,469,735 | USD | 2026-12-19 | llama_stablecoins | DefiLlama totalCirculatingUSD.peggedUSD on NEAR |
+| `stablecoin_supply_30d_change_pct` | -1.547 | % | 2026-12-19 | llama_stablecoins | stablecoin supply vs 30d earlier |
+| `stablecoin_supply_365d_change_pct` | 7.595 | % | 2026-12-19 | llama_stablecoins | stablecoin supply vs 365d earlier |
+| `stablecoin_chain_rank` | 28 | rank | latest | llama_stablecoin_chains | NEAR's rank by USD-pegged stablecoin supply among 219 chains |
+| `dex_volume_near_30d` | 5,501,559,161 | USD | 2026-12-19 | llama_chain_dex | DefiLlama DEX volume attributed to NEAR chain, 30d sum (includes NEAR Intents) |
+| `intents_volume_30d` | 5164408556 | USD | 2026-12-18 | llama_intents_volume | DefiLlama NEAR Intents volume, 30d sum |
+| `intents_volume_30d_mom_pct` | 32 | % | 2026-12-18 | llama_intents_volume | 30d sum vs previous 30d |
+| `intents_volume_30d_yoy_pct` | 103 | % | 2026-12-18 | llama_intents_volume | 30d sum vs same window a year earlier |
+| `intents_volume_1y` | 35,629,274,962 | USD | 2026-12-18 | llama_intents_volume | DefiLlama total1y |
+| `intents_volume_all_time` | 43,631,838,759 | USD | 2026-12-18 | llama_intents_volume | DefiLlama totalAllTime |
+| `intents_first_day` | 2024-12-10 | date | 2026-12-18 | llama_intents_volume | first day with volume in DefiLlama series |
+| `intents_fees_30d` | 11,391,996 | USD | 2026-12-18 | llama_intents_fees | DefiLlama NEAR Intents fees, 30d sum |
+| `intents_share_of_near_dex_pct` | 94 | % | 2026-12-18 | llama | Intents 30d volume / all NEAR-chain DEX 30d volume |
+| `near_price_usd` | 2.433 | USD | 2026-12-19 | price_history (CoinGecko) | last daily close |
+| `near_price_365d_change_pct` | 58 | % | 2026-12-19 | price_history (CoinGecko) | price now vs ~365d earlier (nearest point within 3 days) |
+| `price_crosscheck_nearblocks_diff_pct` | -0.106 | % | latest | nearblocks_stats vs price_history (CoinGecko) | NearBlocks spot price vs primary price source (data-quality check) |
+| `fees_crosscheck_diff_pct` | 27 | % | 2026-12-18 | nearblocks_charts vs llama_chain_fees | NearBlocks 30d fee USD vs DefiLlama 30d fee USD (independent indexers; data-quality check) |
 | `hyp_intents_lead_corr` | 0.007 | corr | 2026-11-22 | derived (hypothesis test) | mean corr of weekly dlog Intents volume vs usage 1-4w later, 2025-01-12..2026-11-22 |
 | `hyp_price_lead_corr` | 0.030 | corr | 2026-11-22 | derived (hypothesis test) | mean corr of weekly dlog NEAR price vs usage 1-4w later, 2025-01-12..2026-11-22 |
 | `hyp_intents_minus_price_lead_corr` | -0.023 | corr | 2026-11-22 | derived (hypothesis test) | Intents lead corr minus price lead corr |
@@ -236,7 +236,7 @@ lead-lag correlation rises above the noise band.
   public daily charts are used instead; their definition of "transaction" and "active account" is NearBlocks'.
 - **Validator commission** is an assumption (`assumptions.yaml`), not fetched.
 - **CoinGecko free tier** returns at most 365 days; the multi-year price line and the lead-lag test use
-  NearBlocks' daily `near_price` (cross-checked against the primary price source, CoinGecko: -0.0% difference today). If CoinGecko rate-limits, the build falls back to DefiLlama's coins API and says so in the source table.
+  NearBlocks' daily `near_price` (cross-checked against the primary price source, CoinGecko: -0.1% difference today). If CoinGecko rate-limits, the build falls back to DefiLlama's coins API and says so in the source table.
 - Correlation is not causation; weekly data over < 2 years is a small sample.
 - This is research, not financial advice.
 
@@ -244,19 +244,19 @@ lead-lag correlation rises above the noise band.
 
 | Source | Endpoint | Status | Fetched (UTC) |
 |---|---|---|---|
-| rpc_block | https://rpc.mainnet.near.org | ok | 2026-12-18T09:35:19+00:00 |
-| rpc_validators | https://rpc.mainnet.near.org | ok | 2026-12-18T09:35:19+00:00 |
-| rpc_protocol_config | https://rpc.mainnet.near.org | ok | 2026-12-18T09:35:19+00:00 |
-| nearblocks_charts | https://api.nearblocks.io/v1/charts | failed: HTTP 410: {"data":null,"errors":[{"message":"API v1 was retired on 2026-11-22. Use /v3; see /api-docs/migration."}]} | 2026-12-18T09:35:19+00:00 |
+| rpc_block | https://rpc.mainnet.near.org | ok | 2026-12-19T09:12:23+00:00 |
+| rpc_validators | https://rpc.mainnet.near.org | ok | 2026-12-19T09:12:23+00:00 |
+| rpc_protocol_config | https://rpc.mainnet.near.org | ok | 2026-12-19T09:12:23+00:00 |
+| nearblocks_charts | https://api.nearblocks.io/v1/charts | failed: HTTP 410: {"data":null,"errors":[{"message":"API v1 was retired on 2026-11-22. Use /v3; see /api-docs/migration."}]} | 2026-12-19T09:12:23+00:00 |
 | nearblocks_charts | https://api.nearblocks.io/v1/charts | stale snapshot used | 2026-11-21T11:00:03+00:00 |
-| nearblocks_stats | https://api.nearblocks.io/v1/stats | ok | 2026-12-18T09:35:19+00:00 |
-| llama_chain_tvl | https://api.llama.fi/v2/historicalChainTvl/Near | ok | 2026-12-18T09:35:19+00:00 |
-| llama_chain_fees | https://api.llama.fi/summary/fees/near?dataType=dailyFees | ok | 2026-12-18T09:35:19+00:00 |
-| llama_chain_revenue | https://api.llama.fi/summary/fees/near?dataType=dailyRevenue | ok | 2026-12-18T09:35:19+00:00 |
-| llama_stablecoins | https://stablecoins.llama.fi/stablecoincharts/Near | ok | 2026-12-18T09:35:19+00:00 |
-| llama_stablecoin_chains | https://stablecoins.llama.fi/stablecoinchains | ok | 2026-12-18T09:35:19+00:00 |
-| llama_chain_dex | https://api.llama.fi/overview/dexs/near | ok | 2026-12-18T09:35:19+00:00 |
-| llama_intents_volume | https://api.llama.fi/summary/dexs/near-intents | ok | 2026-12-18T09:35:19+00:00 |
-| llama_intents_fees | https://api.llama.fi/summary/fees/near-intents?dataType=dailyFees | ok | 2026-12-18T09:35:19+00:00 |
-| price_history | https://api.coingecko.com/api/v3/coins/near/market_chart?vs_currency=usd&days=365&interval=daily | ok | 2026-12-18T09:35:19+00:00 |
-| intents_explorer | https://explorer.near-intents.org/api/v0/transactions | failed: HTTP 400: {"code":"Bad Request","error":{"code":"MISSING_TOKEN","message":"Missing authorization header"}} | 2026-12-18T09:35:19+00:00 |
+| nearblocks_stats | https://api.nearblocks.io/v1/stats | ok | 2026-12-19T09:12:23+00:00 |
+| llama_chain_tvl | https://api.llama.fi/v2/historicalChainTvl/Near | ok | 2026-12-19T09:12:23+00:00 |
+| llama_chain_fees | https://api.llama.fi/summary/fees/near?dataType=dailyFees | ok | 2026-12-19T09:12:23+00:00 |
+| llama_chain_revenue | https://api.llama.fi/summary/fees/near?dataType=dailyRevenue | ok | 2026-12-19T09:12:23+00:00 |
+| llama_stablecoins | https://stablecoins.llama.fi/stablecoincharts/Near | ok | 2026-12-19T09:12:23+00:00 |
+| llama_stablecoin_chains | https://stablecoins.llama.fi/stablecoinchains | ok | 2026-12-19T09:12:23+00:00 |
+| llama_chain_dex | https://api.llama.fi/overview/dexs/near | ok | 2026-12-19T09:12:23+00:00 |
+| llama_intents_volume | https://api.llama.fi/summary/dexs/near-intents | ok | 2026-12-19T09:12:23+00:00 |
+| llama_intents_fees | https://api.llama.fi/summary/fees/near-intents?dataType=dailyFees | ok | 2026-12-19T09:12:23+00:00 |
+| price_history | https://api.coingecko.com/api/v3/coins/near/market_chart?vs_currency=usd&days=365&interval=daily | ok | 2026-12-19T09:12:23+00:00 |
+| intents_explorer | https://explorer.near-intents.org/api/v0/transactions | failed: HTTP 400: {"code":"Bad Request","error":{"code":"MISSING_TOKEN","message":"Missing authorization header"}} | 2026-12-19T09:12:23+00:00 |
